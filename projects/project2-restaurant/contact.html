@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>意大利餐厅 | 联系我们</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .contact-section {
+            padding: 60px 0;
+        }
+        .contact-grid {
+            display: flex;
+            gap: 50px;
+            flex-wrap: wrap;
+        }
+        .contact-info {
+            flex: 1;
+        }
+        .contact-info h3 {
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            color: #e74c3c;
+        }
+        .info-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        .info-icon {
+            font-size: 1.5rem;
+            margin-right: 15px;
+        }
+        .contact-form {
+            flex: 1;
+            background: #f8f9fa;
+            padding: 30px;
+            border-radius: 10px;
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-family: inherit;
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        .map {
+            margin-top: 60px;
+            text-align: center;
+        }
+        .map-placeholder {
+            height: 300px;
+            background: #ddd;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #666;
+        }
+        @media (max-width: 768px) {
+            .contact-grid { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="logo">意式<span>美味</span></a>
+        <div class="hamburger" id="hamburger">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="index.html">首页</a></li>
+            <li><a href="menu.html">菜单</a></li>
+            <li><a href="about.html">关于我们</a></li>
+            <li><a href="contact.html" class="active">联系我们</a></li>
+        </ul>
+    </nav>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>联系我们</h1>
+            <p>预订座位或咨询问题，欢迎联系我们</p>
+        </div>
+    </section>
+
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>餐厅信息</h3>
+                    <div class="info-item">
+                        <div class="info-icon">📍</div>
+                        <div>澳门某某路123号</div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">📞</div>
+                        <div>+853 1234 5678</div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">📧</div>
+                        <div>info@italianrestaurant.com</div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">⏰</div>
+                        <div>午餐 11:30-14:30 | 晚餐 17:30-21:30</div>
+                    </div>
+                    
+                    <h3 style="margin-top: 30px;">交通方式</h3>
+                    <p>🚌 公交：乘坐XX路至XX站下车</p>
+                    <p>🚗 自驾：餐厅提供免费停车位</p>
+                    <p>🚕 打车：告诉司机"意式美味餐厅"</p>
+                </div>
+
+                <div class="contact-form">
+                    <h3>在线预订</h3>
+                    <form id="reservationForm">
+                        <div class="form-group">
+                            <label>姓名 *</label>
+                            <input type="text" required>
+                        </div>
+                        <div class="form-group">
+                            <label>电话 *</label>
+                            <input type="tel" required>
+                        </div>
+                        <div class="form-group">
+                            <label>邮箱</label>
+                            <input type="email">
+                        </div>
+                        <div class="form-group">
+                            <label>日期 *</label>
+                            <input type="date" required>
+                        </div>
+                        <div class="form-group">
+                            <label>时间 *</label>
+                            <select required>
+                                <option>11:30</option>
+                                <option>12:00</option>
+                                <option>12:30</option>
+                                <option>13:00</option>
+                                <option>17:30</option>
+                                <option>18:00</option>
+                                <option>18:30</option>
+                                <option>19:00</option>
+                                <option>19:30</option>
+                                <option>20:00</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>人数 *</label>
+                            <select required>
+                                <option>1人</option>
+                                <option>2人</option>
+                                <option>3人</option>
+                                <option>4人</option>
+                                <option>5-6人</option>
+                                <option>7-8人</option>
+                                <option>8人以上</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>特殊要求</label>
+                            <textarea rows="3" placeholder="如有特殊要求，请注明"></textarea>
+                        </div>
+                        <button type="submit" class="btn" style="width: 100%;">立即预订</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="map">
+                <h3>我们的位置</h3>
+                <div class="map-placeholder">
+                    🗺️ 地图位置 - 澳门某某路123号
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 意式美味餐厅 | 品味正宗意大利风味</p>
+        <p>CISC3003 展示项目 | 美食餐厅网站</p>
+    </footer>
+
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('navMenu');
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+        
+        document.getElementById('reservationForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('预订成功！我们会尽快与您确认。');
+            this.reset();
+        });
+    </script>
+</body>
+</html>

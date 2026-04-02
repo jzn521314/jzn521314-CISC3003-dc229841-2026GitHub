@@ -1,0 +1,286 @@
+/* ========================================
+   showcase.css - 展示页专属样式
+   ======================================== */
+
+/* 页面标题 */
+.page-header {
+    background: linear-gradient(135deg, #2c3e50 0%, #27ae60 100%);
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.page-header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+/* 作品集项目 */
+.portfolio-projects {
+    padding: 60px 0;
+}
+
+.projects-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.project-card {
+    display: flex;
+    gap: 30px;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+}
+
+.project-image {
+    flex: 1;
+    min-width: 250px;
+}
+
+.project-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.project-info {
+    flex: 1;
+    padding: 25px;
+}
+
+.project-info h3 {
+    font-size: 1.5rem;
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+
+.project-info p {
+    color: #666;
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.project-tech {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.project-tech span {
+    background: #f8f9fa;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    color: #e74c3c;
+}
+
+.project-link {
+    display: inline-block;
+    color: #e74c3c;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.project-link:hover {
+    text-decoration: underline;
+}
+
+/* 成就区域 */
+.accomplishments {
+    background-color: #f8f9fa;
+    padding: 60px 0;
+}
+
+.accomplishments-grid {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.accomplishment-card {
+    flex: 1;
+    min-width: 200px;
+    text-align: center;
+    padding: 30px;
+    background: white;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+.accomplishment-card:hover {
+    transform: translateY(-5px);
+}
+
+.accomplishment-icon {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+.accomplishment-card h3 {
+    color: #2c3e50;
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+
+/* 业务优惠 */
+.offers {
+    padding: 60px 0;
+}
+
+.offers-grid {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.offer-card {
+    flex: 1;
+    min-width: 280px;
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    position: relative;
+    transition: transform 0.3s;
+}
+
+.offer-card:hover {
+    transform: translateY(-5px);
+}
+
+.offer-card.featured {
+    border: 2px solid #e74c3c;
+    transform: scale(1.02);
+}
+
+.offer-badge {
+    display: inline-block;
+    background: #e74c3c;
+    color: white;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    margin-bottom: 20px;
+}
+
+.offer-card h3 {
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+}
+
+.offer-price {
+    font-size: 1.2rem;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.offer-price span {
+    color: #e74c3c;
+    font-weight: bold;
+}
+
+.offer-features {
+    list-style: none;
+    margin-bottom: 25px;
+}
+
+.offer-features li {
+    margin-bottom: 10px;
+    color: #555;
+}
+
+.btn-offer {
+    display: inline-block;
+    background: #2c3e50;
+    color: white;
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+.btn-offer:hover {
+    background: #e74c3c;
+}
+
+/* 客户评价 */
+.testimonials {
+    background-color: #f8f9fa;
+    padding: 60px 0;
+}
+
+.testimonials-grid {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.testimonial-card {
+    flex: 1;
+    min-width: 280px;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    text-align: center;
+}
+
+.testimonial-card p {
+    font-style: italic;
+    margin-bottom: 20px;
+    color: #555;
+}
+
+.client {
+    border-top: 1px solid #eee;
+    padding-top: 15px;
+}
+
+.client strong {
+    display: block;
+    color: #2c3e50;
+}
+
+.client span {
+    font-size: 0.8rem;
+    color: #999;
+}
+
+/* 响应式 */
+@media (max-width: 768px) {
+    .page-header h1 {
+        font-size: 1.8rem;
+    }
+    
+    .project-card {
+        flex-direction: column;
+    }
+    
+    .project-image {
+        min-width: auto;
+        height: 200px;
+    }
+    
+    .accomplishments-grid,
+    .offers-grid,
+    .testimonials-grid {
+        flex-direction: column;
+    }
+    
+    .offer-card.featured {
+        transform: none;
+    }
+}

@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Easy Bank | 联系我们</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .contact-section {
+            padding: 60px 0;
+        }
+        .contact-grid {
+            display: flex;
+            gap: 50px;
+            flex-wrap: wrap;
+        }
+        .contact-info {
+            flex: 1;
+        }
+        .contact-info h3 {
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            color: #2bb7da;
+        }
+        .info-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        .info-icon {
+            font-size: 1.5rem;
+            margin-right: 15px;
+        }
+        .contact-form {
+            flex: 1;
+            background: #f4f5f7;
+            padding: 30px;
+            border-radius: 15px;
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-family: inherit;
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        .support {
+            background: #f4f5f7;
+            padding: 60px 0;
+            text-align: center;
+        }
+        .support-grid {
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-top: 40px;
+        }
+        .support-card {
+            flex: 1;
+            min-width: 200px;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+        }
+        .support-card .icon {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+        }
+        @media (max-width: 768px) {
+            .contact-grid { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="logo">Easy<span>Bank</span></a>
+        <div class="hamburger" id="hamburger">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="index.html">首页</a></li>
+            <li><a href="features.html">功能</a></li>
+            <li><a href="about.html">关于</a></li>
+            <li><a href="contact.html" class="active">联系我们</a></li>
+        </ul>
+    </nav>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>联系我们</h1>
+            <p>有任何问题，我们随时为您解答</p>
+        </div>
+    </section>
+
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>联系方式</h3>
+                    <div class="info-item">
+                        <div class="info-icon">📍</div>
+                        <div>澳门金融中心12楼</div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">📞</div>
+                        <div>客服热线：+853 1234 5678</div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">📧</div>
+                        <div>support@easybank.com</div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">⏰</div>
+                        <div>客服时间：7×24小时</div>
+                    </div>
+                    
+                    <h3 style="margin-top: 30px;">社交媒体</h3>
+                    <div class="info-item">
+                        <div class="info-icon">💬</div>
+                        <div>微信公众号：EasyBank</div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">📱</div>
+                        <div>App Store / Google Play 搜索"Easy Bank"</div>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <h3>在线留言</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label>姓名 *</label>
+                            <input type="text" required>
+                        </div>
+                        <div class="form-group">
+                            <label>手机号 *</label>
+                            <input type="tel" required>
+                        </div>
+                        <div class="form-group">
+                            <label>邮箱</label>
+                            <input type="email">
+                        </div>
+                        <div class="form-group">
+                            <label>咨询类型 *</label>
+                            <select required>
+                                <option>开户咨询</option>
+                                <option>账户问题</option>
+                                <option>投诉建议</option>
+                                <option>合作咨询</option>
+                                <option>其他</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>留言内容 *</label>
+                            <textarea rows="4" placeholder="请详细描述您的问题..."></textarea>
+                        </div>
+                        <button type="submit" class="btn" style="width: 100%;">提交留言</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="support">
+        <div class="container">
+            <h2>常见问题</h2>
+            <div class="support-grid">
+                <div class="support-card">
+                    <div class="icon">📝</div>
+                    <h3>如何开户？</h3>
+                    <p>下载App，填写信息，5分钟完成开户</p>
+                </div>
+                <div class="support-card">
+                    <div class="icon">💳</div>
+                    <h3>有年费吗？</h3>
+                    <p>基础账户0年费，高级账户49元/月</p>
+                </div>
+                <div class="support-card">
+                    <div class="icon">🔒</div>
+                    <h3>安全吗？</h3>
+                    <p>银行级加密，资金安全有保障</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Easy Bank | 数字银行，让生活更简单</p>
+        <p>CISC3003 展示项目 | Easy Bank 网站</p>
+    </footer>
+
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('navMenu');
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+        
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('留言已提交！我们会尽快回复您。');
+            this.reset();
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>双子星设计工作室 | 简介</title>
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/cisc3003-PairAssgn-profile.css">
+</head>
+<body>
+
+    <!-- ========== 导航栏 ========== -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <a href="cisc3003-PairAssgn-home.html">双子星<span>设计工作室</span></a>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item"><a href="cisc3003-PairAssgn-home.html" class="nav-link">首页</a></li>
+                <li class="nav-item"><a href="cisc3003-PairAssgn-profile.html" class="nav-link active">简介</a></li>
+                <li class="nav-item"><a href="cisc3003-PairAssgn-summary.html" class="nav-link">总结</a></li>
+                <li class="nav-item"><a href="cisc3003-PairAssgn-showcase.html" class="nav-link">展示</a></li>
+                <li class="nav-item"><a href="cisc3003-PairAssgn-qualification.html" class="nav-link">资质</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ========== 主内容 ========== -->
+    <main>
+        <!-- 页面标题 -->
+        <section class="page-header">
+            <div class="container">
+                <h1>关于我们</h1>
+                <p>了解双子星设计工作室的价值观、信念与愿景</p>
+            </div>
+        </section>
+
+        <!-- 价值观和信念 -->
+        <section class="values">
+            <div class="container">
+                <h2 class="section-title">我们的价值观与信念</h2>
+                <div class="values-grid">
+                    <div class="value-card">
+                        <div class="value-icon">🎯</div>
+                        <h3>追求卓越</h3>
+                        <p>代码质量和用户体验是我们的核心追求，每一个项目都力求完美。</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="value-icon">🤝</div>
+                        <h3>诚信合作</h3>
+                        <p>与客户保持透明沟通，按时交付，信守承诺。</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="value-icon">💡</div>
+                        <h3>持续创新</h3>
+                        <p>紧跟技术前沿，不断学习新技术、新工具。</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="value-icon">🌍</div>
+                        <h3>用户至上</h3>
+                        <p>以人为本的设计理念，创造真正有价值的产品。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 职业抱负 -->
+        <section class="aspirations">
+            <div class="container">
+                <h2 class="section-title">职业抱负</h2>
+                <div class="aspirations-content">
+                    <div class="aspiration-item">
+                        <h3>🎓 短期目标 (1-2年)</h3>
+                        <p>掌握React和Vue等主流前端框架，提升全栈开发能力，完成10个以上商业项目。</p>
+                    </div>
+                    <div class="aspiration-item">
+                        <h3>🚀 中期目标 (3-5年)</h3>
+                        <p>成为行业知名的全栈开发专家，建立个人技术品牌，带领小型开发团队。</p>
+                    </div>
+                    <div class="aspiration-item">
+                        <h3>🏆 长期目标 (5-10年)</h3>
+                        <p>创办自己的科技公司，培养下一代开发者，为开源社区做出贡献。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 兴趣爱好 -->
+        <section class="hobbies">
+            <div class="container">
+                <h2 class="section-title">兴趣爱好</h2>
+                <div class="hobbies-grid">
+                    <div class="hobby-card">
+                        <h3>📖 阅读技术书籍</h3>
+                        <p>每月至少读一本技术或设计相关书籍，持续充电。</p>
+                    </div>
+                    <div class="hobby-card">
+                        <h3>🎮 独立游戏</h3>
+                        <p>喜欢玩解谜类独立游戏，激发创意思维。</p>
+                    </div>
+                    <div class="hobby-card">
+                        <h3>🏃 户外运动</h3>
+                        <p>跑步和徒步旅行，保持身心健康。</p>
+                    </div>
+                    <div class="hobby-card">
+                        <h3>✍️ 技术写作</h3>
+                        <p>在个人博客分享技术心得和学习笔记。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 博客文章 -->
+        <section class="blog">
+            <div class="container">
+                <h2 class="section-title">最新博客文章</h2>
+                <div class="blog-grid">
+                    <article class="blog-post">
+                        <h3>如何快速学习CSS Grid布局</h3>
+                        <p class="post-date">2026年3月15日</p>
+                        <p>CSS Grid是现代网页布局的核心技术，本文分享学习方法和实战技巧...</p>
+                        <a href="#" class="read-more">阅读更多 →</a>
+                    </article>
+                    <article class="blog-post">
+                        <h3>响应式设计的10个最佳实践</h3>
+                        <p class="post-date">2026年3月8日</p>
+                        <p>移动优先设计原则，让你的网站适配所有设备尺寸...</p>
+                        <a href="#" class="read-more">阅读更多 →</a>
+                    </article>
+                    <article class="blog-post">
+                        <h3>JavaScript闭包详解</h3>
+                        <p class="post-date">2026年3月1日</p>
+                        <p>理解闭包是掌握JavaScript的关键，本文用简单例子解释复杂概念...</p>
+                        <a href="#" class="read-more">阅读更多 →</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 联系方式 -->
+        <section class="contact">
+            <div class="container">
+                <h2 class="section-title">联系我们</h2>
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h3>双子星设计工作室</h3>
+                        <p>📧 邮箱：jiao.zinan@example.com</p>
+                        <p>📱 电话：66642112</p>
+                    </div>
+                    <form class="contact-form">
+                        <input type="text" placeholder="您的姓名" required>
+                        <input type="email" placeholder="您的邮箱" required>
+                        <textarea rows="4" placeholder="留言内容"></textarea>
+                        <button type="submit" class="btn-primary">发送消息</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ========== 页脚 ========== -->
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 双子星设计工作室 | 让创意点亮网络</p>
+            <p class="student-info">
+                CISC3003 Web Programming - 2026: dc229841+焦子楠 | dc229841+焦子楠
+            </p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

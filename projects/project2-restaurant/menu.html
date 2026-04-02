@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>意大利餐厅 | 菜单</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .menu-section {
+            padding: 60px 0;
+        }
+        .menu-section h2 {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 40px;
+            color: #e74c3c;
+        }
+        .menu-grid {
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        .menu-item {
+            flex: 1;
+            min-width: 280px;
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        .menu-item:hover {
+            transform: translateY(-5px);
+        }
+        .menu-img {
+            height: 200px;
+            background: #e74c3c;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 3rem;
+        }
+        .menu-info {
+            padding: 20px;
+        }
+        .menu-info h3 {
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+        }
+        .menu-info p {
+            color: #666;
+            margin-bottom: 10px;
+        }
+        .price {
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: #e74c3c;
+        }
+        .category {
+            background: #f8f9fa;
+            padding: 60px 0;
+        }
+        .category:nth-child(even) {
+            background: white;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="logo">意式<span>美味</span></a>
+        <div class="hamburger" id="hamburger">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="index.html">首页</a></li>
+            <li><a href="menu.html" class="active">菜单</a></li>
+            <li><a href="about.html">关于我们</a></li>
+            <li><a href="contact.html">联系我们</a></li>
+        </ul>
+    </nav>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>我们的菜单</h1>
+            <p>精选意大利经典美食</p>
+        </div>
+    </section>
+
+    <!-- 前菜 -->
+    <section class="category">
+        <div class="container">
+            <h2 class="section-title">🍴 前菜</h2>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <div class="menu-img">🥗</div>
+                    <div class="menu-info">
+                        <h3>凯撒沙拉</h3>
+                        <p>罗马生菜、帕玛森奶酪、秘制酱汁</p>
+                        <span class="price">¥48</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-img">🦐</div>
+                    <div class="menu-info">
+                        <h3>蒜香虾仁</h3>
+                        <p>新鲜虾仁、大蒜、橄榄油、辣椒</p>
+                        <span class="price">¥68</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-img">🥖</div>
+                    <div class="menu-info">
+                        <h3>蒜香面包</h3>
+                        <p>法棍面包、蒜香黄油、香草</p>
+                        <span class="price">¥28</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 披萨 -->
+    <section class="category">
+        <div class="container">
+            <h2 class="section-title">🍕 手工披萨</h2>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <div class="menu-img">🍕</div>
+                    <div class="menu-info">
+                        <h3>玛格丽特披萨</h3>
+                        <p>番茄酱、马苏里拉奶酪、罗勒叶</p>
+                        <span class="price">¥68</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-img">🍕</div>
+                    <div class="menu-info">
+                        <h3>意大利辣香肠披萨</h3>
+                        <p>番茄酱、奶酪、意大利辣香肠</p>
+                        <span class="price">¥78</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-img">🍕</div>
+                    <div class="menu-info">
+                        <h3>海鲜披萨</h3>
+                        <p>虾仁、鱿鱼、青口贝、奶酪</p>
+                        <span class="price">¥88</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 意面 -->
+    <section class="category">
+        <div class="container">
+            <h2 class="section-title">🍝 意式面食</h2>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <div class="menu-img">🍝</div>
+                    <div class="menu-info">
+                        <h3>经典肉酱意面</h3>
+                        <p>番茄肉酱、帕玛森奶酪</p>
+                        <span class="price">¥58</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-img">🍝</div>
+                    <div class="menu-info">
+                        <h3>奶油蘑菇意面</h3>
+                        <p>奶油酱、蘑菇、培根</p>
+                        <span class="price">¥62</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-img">🍝</div>
+                    <div class="menu-info">
+                        <h3>海鲜墨鱼面</h3>
+                        <p>墨鱼汁面、海鲜、白葡萄酒</p>
+                        <span class="price">¥88</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 主菜 -->
+    <section class="category">
+        <div class="container">
+            <h2 class="section-title">🥩 主菜</h2>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <div class="menu-img">🥩</div>
+                    <div class="menu-info">
+                        <h3>战斧牛排</h3>
+                        <p>500g澳洲和牛、迷迭香烤制</p>
+                        <span class="price">¥158</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-img">🐟</div>
+                    <div class="menu-info">
+                        <h3>香煎三文鱼</h3>
+                        <p>挪威三文鱼、柠檬黄油酱</p>
+                        <span class="price">¥98</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-img">🐔</div>
+                    <div class="menu-info">
+                        <h3>意式烤鸡</h3>
+                        <p>迷迭香、大蒜、柠檬腌制</p>
+                        <span class="price">¥78</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 甜点 -->
+    <section class="category">
+        <div class="container">
+            <h2 class="section-title">🍰 甜点</h2>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <div class="menu-img">🍰</div>
+                    <div class="menu-info">
+                        <h3>提拉米苏</h3>
+                        <p>马斯卡彭奶酪、咖啡、可可粉</p>
+                        <span class="price">¥38</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-img">🍨</div>
+                    <div class="menu-info">
+                        <h3>意式冰淇淋</h3>
+                        <p>香草/巧克力/草莓口味</p>
+                        <span class="price">¥28</span>
+                    </div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-img">🍮</div>
+                    <div class="menu-info">
+                        <h3>焦糖布丁</h3>
+                        <p>焦糖脆皮、香草布丁</p>
+                        <span class="price">¥32</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 意式美味餐厅 | 品味正宗意大利风味</p>
+        <p>CISC3003 展示项目 | 美食餐厅网站</p>
+    </footer>
+
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('navMenu');
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>意大利餐厅 | 关于我们</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .story {
+            padding: 60px 0;
+        }
+        .story-content {
+            display: flex;
+            gap: 50px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .story-text {
+            flex: 1;
+        }
+        .story-text h2 {
+            font-size: 2rem;
+            color: #e74c3c;
+            margin-bottom: 20px;
+        }
+        .story-image {
+            flex: 1;
+            height: 350px;
+            background: #e74c3c;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.5rem;
+        }
+        .chefs {
+            background: #f8f9fa;
+            padding: 60px 0;
+        }
+        .chefs-grid {
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-top: 40px;
+        }
+        .chef-card {
+            flex: 1;
+            min-width: 250px;
+            text-align: center;
+        }
+        .chef-photo {
+            width: 200px;
+            height: 200px;
+            background: #e74c3c;
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 3rem;
+        }
+        .hours {
+            padding: 60px 0;
+            text-align: center;
+        }
+        .hours-grid {
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-top: 30px;
+        }
+        .hours-card {
+            background: #f8f9fa;
+            padding: 30px;
+            border-radius: 10px;
+            min-width: 200px;
+        }
+        @media (max-width: 768px) {
+            .story-content { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="logo">意式<span>美味</span></a>
+        <div class="hamburger" id="hamburger">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="index.html">首页</a></li>
+            <li><a href="menu.html">菜单</a></li>
+            <li><a href="about.html" class="active">关于我们</a></li>
+            <li><a href="contact.html">联系我们</a></li>
+        </ul>
+    </nav>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>关于我们</h1>
+            <p>了解我们的故事与理念</p>
+        </div>
+    </section>
+
+    <section class="story">
+        <div class="container">
+            <div class="story-content">
+                <div class="story-text">
+                    <h2>我们的故事</h2>
+                    <p>意式美味餐厅成立于2015年，由一位热爱意大利美食的厨师创立。我们坚持使用最新鲜的食材，用心烹饪每一道菜品。</p>
+                    <p style="margin-top: 1rem;">餐厅的名字"意式美味"代表着我们对意大利美食文化的热爱与传承。我们相信，真正的美食不仅仅是味觉的享受，更是一种生活态度。</p>
+                    <p style="margin-top: 1rem;">多年来，我们不断探索和创新，将传统意大利美食与现代烹饪技术相结合，为顾客带来独特的用餐体验。</p>
+                </div>
+                <div class="story-image">
+                    🏠 餐厅故事
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="chefs">
+        <div class="container">
+            <h2 style="text-align: center; font-size: 2rem;">我们的主厨团队</h2>
+            <div class="chefs-grid">
+                <div class="chef-card">
+                    <div class="chef-photo">👨‍🍳</div>
+                    <h3>Marco Bianchi</h3>
+                    <p>行政主厨</p>
+                    <p>来自意大利米兰，20年烹饪经验</p>
+                </div>
+                <div class="chef-card">
+                    <div class="chef-photo">👩‍🍳</div>
+                    <h3>张丽华</h3>
+                    <p>甜点主厨</p>
+                    <p>法国蓝带毕业，擅长意式甜点</p>
+                </div>
+                <div class="chef-card">
+                    <div class="chef-photo">👨‍🍳</div>
+                    <h3>李明</h3>
+                    <p>披萨主厨</p>
+                    <p>意大利那不勒斯披萨认证</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="hours">
+        <div class="container">
+            <h2 style="font-size: 2rem; margin-bottom: 1rem;">营业时间</h2>
+            <div class="hours-grid">
+                <div class="hours-card">
+                    <h3>午餐</h3>
+                    <p>11:30 - 14:30</p>
+                </div>
+                <div class="hours-card">
+                    <h3>晚餐</h3>
+                    <p>17:30 - 21:30</p>
+                </div>
+                <div class="hours-card">
+                    <h3>周末</h3>
+                    <p>11:30 - 22:00</p>
+                </div>
+            </div>
+            <p style="margin-top: 2rem;">📍 地址：澳门某某路123号</p>
+            <p>📞 电话：+853 1234 5678</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 意式美味餐厅 | 品味正宗意大利风味</p>
+        <p>CISC3003 展示项目 | 美食餐厅网站</p>
+    </footer>
+
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('navMenu');
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>

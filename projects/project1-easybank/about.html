@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Easy Bank | 关于我们</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .mission {
+            padding: 60px 0;
+            text-align: center;
+        }
+        .mission h2 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+        }
+        .mission p {
+            max-width: 700px;
+            margin: 0 auto;
+            color: #666;
+        }
+        .story {
+            background: #f4f5f7;
+            padding: 60px 0;
+        }
+        .story-content {
+            display: flex;
+            gap: 50px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .story-text {
+            flex: 1;
+        }
+        .story-text h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: #2bb7da;
+        }
+        .story-image {
+            flex: 1;
+            height: 300px;
+            background: linear-gradient(135deg, #2bb7da, #1a8faa);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 2rem;
+        }
+        .stats {
+            padding: 60px 0;
+            text-align: center;
+        }
+        .stats-grid {
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        .stat-card {
+            flex: 1;
+            min-width: 150px;
+        }
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #2bb7da;
+        }
+        .team {
+            background: #f4f5f7;
+            padding: 60px 0;
+            text-align: center;
+        }
+        .team-grid {
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-top: 40px;
+        }
+        .team-card {
+            flex: 1;
+            min-width: 200px;
+        }
+        .team-photo {
+            width: 120px;
+            height: 120px;
+            background: linear-gradient(135deg, #2bb7da, #1a8faa);
+            border-radius: 50%;
+            margin: 0 auto 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 2.5rem;
+        }
+        @media (max-width: 768px) {
+            .story-content { flex-direction: column; text-align: center; }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="logo">Easy<span>Bank</span></a>
+        <div class="hamburger" id="hamburger">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="index.html">首页</a></li>
+            <li><a href="features.html">功能</a></li>
+            <li><a href="about.html" class="active">关于</a></li>
+            <li><a href="contact.html">联系我们</a></li>
+        </ul>
+    </nav>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>关于Easy Bank</h1>
+            <p>让银行服务更贴近每个人</p>
+        </div>
+    </section>
+
+    <section class="mission">
+        <div class="container">
+            <h2>我们的使命</h2>
+            <p>Easy Bank致力于通过科技创新，为每个人提供简单、透明、安全的银行服务。我们相信，银行服务应该像发短信一样简单。</p>
+        </div>
+    </section>
+
+    <section class="story">
+        <div class="container">
+            <div class="story-content">
+                <div class="story-text">
+                    <h3>我们的故事</h3>
+                    <p>Easy Bank成立于2018年，由一群金融和技术专家共同创立。我们看到了传统银行业务的痛点——繁琐的流程、隐藏的费用、复杂的操作。</p>
+                    <p style="margin-top: 1rem;">因此，我们决定打造一个真正以用户为中心的数字银行。从开户到日常使用，我们都力求简单明了。</p>
+                    <p style="margin-top: 1rem;">如今，Easy Bank已经服务了超过100万用户，我们仍在不断改进，为用户提供更好的服务。</p>
+                </div>
+                <div class="story-image">
+                    🏦 Easy Bank 故事
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number">100万+</div>
+                    <p>注册用户</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">50亿+</div>
+                    <p>交易总额</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">99.9%</div>
+                    <p>系统可用率</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">24/7</div>
+                    <p>客服支持</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="team">
+        <div class="container">
+            <h2>领导团队</h2>
+            <div class="team-grid">
+                <div class="team-card">
+                    <div class="team-photo">👨</div>
+                    <h3>张伟</h3>
+                    <p>创始人 & CEO</p>
+                    <p>前投资银行家</p>
+                </div>
+                <div class="team-card">
+                    <div class="team-photo">👩</div>
+                    <h3>李娜</h3>
+                    <p>CTO</p>
+                    <p>20年技术经验</p>
+                </div>
+                <div class="team-card">
+                    <div class="team-photo">👨</div>
+                    <h3>王强</h3>
+                    <p>COO</p>
+                    <p>运营管理专家</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Easy Bank | 数字银行，让生活更简单</p>
+        <p>CISC3003 展示项目 | Easy Bank 网站</p>
+    </footer>
+
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('navMenu');
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>

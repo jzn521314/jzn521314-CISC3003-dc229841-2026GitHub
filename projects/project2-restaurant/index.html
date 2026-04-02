@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>意大利餐厅 | 首页</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                        url('https://placehold.co/1920x600/e74c3c/white?text=Italian+Restaurant');
+            background-size: cover;
+            height: 500px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+        }
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+        }
+        .features {
+            padding: 60px 0;
+            text-align: center;
+        }
+        .features-grid {
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-top: 40px;
+        }
+        .feature-card {
+            flex: 1;
+            min-width: 200px;
+            padding: 30px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            transition: transform 0.3s;
+        }
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+        .feature-card .icon {
+            font-size: 3rem;
+            margin-bottom: 15px;
+        }
+        .about-preview {
+            background: #f8f9fa;
+            padding: 60px 0;
+        }
+        .about-preview .container {
+            display: flex;
+            gap: 50px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .about-text {
+            flex: 1;
+        }
+        .about-text h2 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+            color: #e74c3c;
+        }
+        .about-image {
+            flex: 1;
+            height: 300px;
+            background: #e74c3c;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.5rem;
+        }
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2rem; }
+            .about-preview .container { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="logo">意式<span>美味</span></a>
+        <div class="hamburger" id="hamburger">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="index.html" class="active">首页</a></li>
+            <li><a href="menu.html">菜单</a></li>
+            <li><a href="about.html">关于我们</a></li>
+            <li><a href="contact.html">联系我们</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+        <div>
+            <h1>正宗意大利风味</h1>
+            <p>用心烹饪每一道美食，带您品味意大利的浪漫与热情</p>
+            <a href="menu.html" class="btn">查看菜单</a>
+            <a href="contact.html" class="btn btn-outline">预订座位</a>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="container">
+            <h2>为什么选择我们？</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="icon">🍕</div>
+                    <h3>新鲜食材</h3>
+                    <p>每日精选新鲜食材，保证品质</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">👨‍🍳</div>
+                    <h3>顶级厨师</h3>
+                    <p>资深意大利主厨团队</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">🏆</div>
+                    <h3>获奖餐厅</h3>
+                    <p>多次获得美食大奖</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon">💝</div>
+                    <h3>温馨环境</h3>
+                    <p>浪漫优雅的用餐氛围</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="about-preview">
+        <div class="container">
+            <div class="about-text">
+                <h2>我们的故事</h2>
+                <p>意式美味餐厅成立于2015年，致力于为顾客提供最地道的意大利美食。我们的主厨曾在意大利米其林餐厅工作多年，将最纯正的意式风味带到您身边。</p>
+                <p style="margin-top: 1rem;">从经典的玛格丽特披萨到手工制作的意式面食，每一道菜品都倾注了我们的热情与匠心。</p>
+                <a href="about.html" class="btn" style="margin-top: 1.5rem;">了解更多</a>
+            </div>
+            <div class="about-image">
+                🍝 餐厅环境
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 意式美味餐厅 | 品味正宗意大利风味</p>
+        <p>CISC3003 展示项目 | 美食餐厅网站</p>
+    </footer>
+
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('navMenu');
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>

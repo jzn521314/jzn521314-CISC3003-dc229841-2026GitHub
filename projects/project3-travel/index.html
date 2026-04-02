@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>远方旅行 | 发现世界之美</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+                        url('https://placehold.co/1920x600/2ecc71/white?text=Travel+World');
+            background-size: cover;
+            height: 550px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+        }
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+        }
+        .search-box {
+            background: white;
+            padding: 20px;
+            border-radius: 50px;
+            display: inline-flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        .search-box input {
+            padding: 12px 20px;
+            width: 250px;
+            border: 1px solid #ddd;
+            border-radius: 30px;
+        }
+        .destinations {
+            padding: 60px 0;
+            text-align: center;
+        }
+        .destinations-grid {
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-top: 40px;
+        }
+        .destination-card {
+            flex: 1;
+            min-width: 250px;
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        .destination-card:hover {
+            transform: translateY(-10px);
+        }
+        .destination-img {
+            height: 200px;
+            background: #2ecc71;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 3rem;
+        }
+        .destination-info {
+            padding: 20px;
+        }
+        .destination-info h3 {
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+        }
+        .price {
+            color: #2ecc71;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+        .services {
+            background: #f8f9fa;
+            padding: 60px 0;
+            text-align: center;
+        }
+        .services-grid {
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-top: 40px;
+        }
+        .service-card {
+            flex: 1;
+            min-width: 200px;
+            padding: 30px;
+            background: white;
+            border-radius: 10px;
+        }
+        .service-card .icon {
+            font-size: 3rem;
+            margin-bottom: 15px;
+        }
+        .featured {
+            padding: 60px 0;
+            text-align: center;
+        }
+        .featured-grid {
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-top: 40px;
+        }
+        .featured-item {
+            flex: 1;
+            min-width: 280px;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+        .featured-img {
+            height: 250px;
+            background: #3498db;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 2rem;
+        }
+        .featured-info {
+            padding: 20px;
+            text-align: left;
+        }
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2rem; }
+            .search-box { border-radius: 20px; }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="logo">远方<span>旅行</span></a>
+        <div class="hamburger" id="hamburger">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="index.html" class="active">首页</a></li>
+            <li><a href="destinations.html">目的地</a></li>
+            <li><a href="about.html">关于我们</a></li>
+            <li><a href="contact.html">联系我们</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+        <div>
+            <h1>发现世界之美</h1>
+            <p>定制您的专属旅程，探索全球最美目的地</p>
+            <div class="search-box">
+                <input type="text" placeholder="搜索目的地...">
+                <button class="btn">搜索</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="destinations">
+        <div class="container">
+            <h2>热门目的地</h2>
+            <p>精选全球最受欢迎的旅行目的地</p>
+            <div class="destinations-grid">
+                <div class="destination-card">
+                    <div class="destination-img">🏝️</div>
+                    <div class="destination-info">
+                        <h3>马尔代夫</h3>
+                        <p>天堂海岛，浪漫之旅</p>
+                        <p class="price">¥8,999起</p>
+                        <a href="#" class="btn" style="margin-top: 10px;">查看详情</a>
+                    </div>
+                </div>
+                <div class="destination-card">
+                    <div class="destination-img">🗻</div>
+                    <div class="destination-info">
+                        <h3>日本</h3>
+                        <p>樱花与富士山</p>
+                        <p class="price">¥5,999起</p>
+                        <a href="#" class="btn" style="margin-top: 10px;">查看详情</a>
+                    </div>
+                </div>
+                <div class="destination-card">
+                    <div class="destination-img">🏔️</div>
+                    <div class="destination-info">
+                        <h3>瑞士</h3>
+                        <p>阿尔卑斯雪山</p>
+                        <p class="price">¥12,999起</p>
+                        <a href="#" class="btn" style="margin-top: 10px;">查看详情</a>
+                    </div>
+                </div>
+                <div class="destination-card">
+                    <div class="destination-img">🏯</div>
+                    <div class="destination-info">
+                        <h3>泰国</h3>
+                        <p>热带风情，美食天堂</p>
+                        <p class="price">¥3,999起</p>
+                        <a href="#" class="btn" style="margin-top: 10px;">查看详情</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="services">
+        <div class="container">
+            <h2>为什么选择我们？</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="icon">✈️</div>
+                    <h3>机票预订</h3>
+                    <p>全球航线，优惠价格</p>
+                </div>
+                <div class="service-card">
+                    <div class="icon">🏨</div>
+                    <h3>酒店住宿</h3>
+                    <p>精选酒店，舒适体验</p>
+                </div>
+                <div class="service-card">
+                    <div class="icon">🗺️</div>
+                    <h3>定制行程</h3>
+                    <p>专属定制，随心所欲</p>
+                </div>
+                <div class="service-card">
+                    <div class="icon">💎</div>
+                    <h3>VIP服务</h3>
+                    <p>24小时管家服务</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="featured">
+        <div class="container">
+            <h2>精选推荐</h2>
+            <div class="featured-grid">
+                <div class="featured-item">
+                    <div class="featured-img">🌴 巴厘岛</div>
+                    <div class="featured-info">
+                        <h3>巴厘岛浪漫之旅</h3>
+                        <p>7天5晚 | 含机票+酒店</p>
+                        <p class="price">¥6,999起</p>
+                    </div>
+                </div>
+                <div class="featured-item">
+                    <div class="featured-img">🗽 纽约</div>
+                    <div class="featured-info">
+                        <h3>纽约都市之旅</h3>
+                        <p>5天3晚 | 自由行套餐</p>
+                        <p class="price">¥8,999起</p>
+                    </div>
+                </div>
+                <div class="featured-item">
+                    <div class="featured-img">🦘 澳大利亚</div>
+                    <div class="featured-info">
+                        <h3>澳大利亚探险之旅</h3>
+                        <p>10天8晚 | 深度游</p>
+                        <p class="price">¥15,999起</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 远方旅行 | 发现世界之美</p>
+        <p>CISC3003 展示项目 | 旅游网站</p>
+    </footer>
+
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('navMenu');
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>

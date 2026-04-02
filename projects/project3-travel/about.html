@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>远方旅行 | 关于我们</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .story {
+            padding: 60px 0;
+        }
+        .story-content {
+            display: flex;
+            gap: 50px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .story-text {
+            flex: 1;
+        }
+        .story-text h2 {
+            font-size: 2rem;
+            color: #2ecc71;
+            margin-bottom: 20px;
+        }
+        .story-image {
+            flex: 1;
+            height: 350px;
+            background: #2ecc71;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.5rem;
+        }
+        .stats {
+            background: #f8f9fa;
+            padding: 60px 0;
+            text-align: center;
+        }
+        .stats-grid {
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        .stat-card {
+            flex: 1;
+            min-width: 150px;
+        }
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #2ecc71;
+        }
+        .team {
+            padding: 60px 0;
+            text-align: center;
+        }
+        .team-grid {
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-top: 40px;
+        }
+        .team-card {
+            flex: 1;
+            min-width: 250px;
+        }
+        .team-photo {
+            width: 150px;
+            height: 150px;
+            background: #2ecc71;
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 3rem;
+        }
+        .values {
+            background: #f8f9fa;
+            padding: 60px 0;
+            text-align: center;
+        }
+        .values-grid {
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-top: 40px;
+        }
+        .value-card {
+            flex: 1;
+            min-width: 200px;
+            padding: 30px;
+            background: white;
+            border-radius: 10px;
+        }
+        .value-card .icon {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+        }
+        @media (max-width: 768px) {
+            .story-content { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="logo">远方<span>旅行</span></a>
+        <div class="hamburger" id="hamburger">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="index.html">首页</a></li>
+            <li><a href="destinations.html">目的地</a></li>
+            <li><a href="about.html" class="active">关于我们</a></li>
+            <li><a href="contact.html">联系我们</a></li>
+        </ul>
+    </nav>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>关于远方旅行</h1>
+            <p>让每一次旅行都成为难忘的回忆</p>
+        </div>
+    </section>
+
+    <section class="story">
+        <div class="container">
+            <div class="story-content">
+                <div class="story-text">
+                    <h2>我们的故事</h2>
+                    <p>远方旅行成立于2015年，是一家专注于提供高品质旅行服务的专业机构。我们相信，旅行不仅仅是到达目的地，更是一种生活方式和人生体验。</p>
+                    <p style="margin-top: 1rem;">多年来，我们致力于为每一位客户打造独一无二的旅行体验，从行程规划到细节安排，都力求完美。我们的团队由热爱旅行的专业人士组成，对世界各地的文化和风景有着深入的了解。</p>
+                    <p style="margin-top: 1rem;">至今为止，我们已经服务了超过10,000名客户，客户满意率达到98%以上。</p>
+                </div>
+                <div class="story-image">
+                    ✈️ 远方旅行故事
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number">10,000+</div>
+                    <p>服务客户</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">50+</div>
+                    <p>全球目的地</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">98%</div>
+                    <p>客户满意率</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">8年</div>
+                    <p>行业经验</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="values">
+        <div class="container">
+            <h2>我们的价值观</h2>
+            <div class="values-grid">
+                <div class="value-card">
+                    <div class="icon">❤️</div>
+                    <h3>客户至上</h3>
+                    <p>始终把客户需求放在第一位</p>
+                </div>
+                <div class="value-card">
+                    <div class="icon">🌟</div>
+                    <h3>追求卓越</h3>
+                    <p>不断优化服务品质</p>
+                </div>
+                <div class="value-card">
+                    <div class="icon">🤝</div>
+                    <h3>诚信经营</h3>
+                    <p>透明价格，真诚服务</p>
+                </div>
+                <div class="value-card">
+                    <div class="icon">🌍</div>
+                    <h3>可持续旅行</h3>
+                    <p>倡导环保旅行方式</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="team">
+        <div class="container">
+            <h2>我们的团队</h2>
+            <div class="team-grid">
+                <div class="team-card">
+                    <div class="team-photo">👩</div>
+                    <h3>张敏</h3>
+                    <p>创始人 & CEO</p>
+                    <p>15年旅游行业经验</p>
+                </div>
+                <div class="team-card">
+                    <div class="team-photo">👨</div>
+                    <h3>李明</h3>
+                    <p>首席旅行顾问</p>
+                    <p>走过50+个国家</p>
+                </div>
+                <div class="team-card">
+                    <div class="team-photo">👩</div>
+                    <h3>王芳</h3>
+                    <p>行程规划师</p>
+                    <p>擅长定制旅行方案</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 远方旅行 | 发现世界之美</p>
+        <p>CISC3003 展示项目 | 旅游网站</p>
+    </footer>
+
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('navMenu');
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>

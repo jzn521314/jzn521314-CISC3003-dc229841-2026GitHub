@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Easy Bank | 数字银行</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 80px 0;
+            flex-wrap: wrap;
+            gap: 50px;
+        }
+        .hero-content {
+            flex: 1;
+        }
+        .hero-content h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            color: #2d3142;
+        }
+        .hero-content p {
+            font-size: 1.1rem;
+            color: #666;
+            margin-bottom: 2rem;
+        }
+        .hero-image {
+            flex: 1;
+            text-align: center;
+        }
+        .hero-image img {
+            max-width: 100%;
+            height: auto;
+        }
+        .features {
+            background: #f4f5f7;
+            padding: 60px 0;
+            text-align: center;
+        }
+        .features-grid {
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-top: 40px;
+        }
+        .feature-card {
+            flex: 1;
+            min-width: 200px;
+            padding: 30px;
+            background: white;
+            border-radius: 10px;
+            transition: transform 0.3s;
+        }
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: 15px;
+        }
+        .articles {
+            padding: 60px 0;
+        }
+        .articles-grid {
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-top: 40px;
+        }
+        .article-card {
+            flex: 1;
+            min-width: 250px;
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+        .article-img {
+            height: 180px;
+            background: linear-gradient(135deg, #2bb7da, #1a8faa);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 2rem;
+        }
+        .article-info {
+            padding: 20px;
+        }
+        .article-author {
+            font-size: 0.8rem;
+            color: #999;
+            margin-bottom: 10px;
+        }
+        .article-info h3 {
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+        }
+        @media (max-width: 768px) {
+            .hero { text-align: center; }
+            .hero-content h1 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="logo">Easy<span>Bank</span></a>
+        <div class="hamburger" id="hamburger">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="index.html" class="active">首页</a></li>
+            <li><a href="features.html">功能</a></li>
+            <li><a href="about.html">关于</a></li>
+            <li><a href="contact.html">联系我们</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <section class="hero">
+            <div class="hero-content">
+                <h1>下一代数字银行</h1>
+                <p>随时随地管理您的财务，享受简单、安全、智能的银行服务。开户只需5分钟，无隐藏费用。</p>
+                <a href="contact.html" class="btn">立即开户</a>
+            </div>
+            <div class="hero-image">
+                <div style="background: linear-gradient(135deg, #2bb7da, #1a8faa); border-radius: 20px; padding: 40px; color: white;">
+                    📱 手机银行App
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <section class="features">
+        <div class="container">
+            <h2>为什么选择Easy Bank？</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">📱</div>
+                    <h3>在线开户</h3>
+                    <p>5分钟快速开户，无需到网点</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💰</div>
+                    <h3>0手续费</h3>
+                    <p>转账、取现免手续费</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔒</div>
+                    <h3>银行级安全</h3>
+                    <p>多重加密保护您的资金</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>智能理财</h3>
+                    <p>AI智能投资建议</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="articles">
+        <div class="container">
+            <h2>最新资讯</h2>
+            <div class="articles-grid">
+                <div class="article-card">
+                    <div class="article-img">📰</div>
+                    <div class="article-info">
+                        <p class="article-author">By Easy Bank</p>
+                        <h3>如何选择适合自己的银行账户</h3>
+                        <p>了解不同类型的银行账户，选择最适合您的方案...</p>
+                    </div>
+                </div>
+                <div class="article-card">
+                    <div class="article-img">📈</div>
+                    <div class="article-info">
+                        <p class="article-author">By Easy Bank</p>
+                        <h3>2026年理财趋势展望</h3>
+                        <p>新的一年如何规划您的财务？专家给出建议...</p>
+                    </div>
+                </div>
+                <div class="article-card">
+                    <div class="article-img">🔐</div>
+                    <div class="article-info">
+                        <p class="article-author">By Easy Bank</p>
+                        <h3>网络安全小贴士：保护您的账户</h3>
+                        <p>学习如何保护您的网上银行账户安全...</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Easy Bank | 数字银行，让生活更简单</p>
+        <p>CISC3003 展示项目 | Easy Bank 网站</p>
+    </footer>
+
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('navMenu');
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
